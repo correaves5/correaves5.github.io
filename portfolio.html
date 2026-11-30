@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Corey Reaves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Corey Reaves</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="resume.html">Resume</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="wrap">
+      <h1>Portfolio</h1>
+      <p class="sub">Selected maps and spatial analysis. Choose any map to read about the project.</p>
+    </div>
+  </div>
+
+  <main class="wrap">
+
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="transportation">Transportation &amp; Safety</button>
+      <button class="filter" data-filter="water">Water Resources</button>
+      <button class="filter" data-filter="terrain">Terrain &amp; Reference</button>
+      <button class="filter" data-filter="census">Census &amp; Thematic</button>
+    </div>
+
+    <section class="category" id="transportation">
+      <h2>Transportation &amp; Safety Analysis</h2>
+      <p class="cat-desc">Spatial statistics applied to transportation planning and public safety.</p>
+      <div class="grid">
+        <a class="card" href="project-mecklenburg-crashes.html">
+          <div class="thumb"><img src="Reaves_GIS_Day_Map2.png" alt="Map of non-motorist crash density and proposed bike and pedestrian infrastructure in Mecklenburg County, North Carolina" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Mecklenburg County, NC &middot; UNC GIS Day 2026 Map Contest</p>
+            <h3>Does the Plan Address the Problem?</h3>
+            <p class="summary">Tests whether planned bike and pedestrian routes reach the county's 33 crash hot spots.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">Kernel density</span><span class="mini-tag">Hot spot analysis</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="category" id="water">
+      <h2>Water Resources &amp; Environment</h2>
+      <p class="cat-desc">Mapping rivers, floodplains, storm surge, and the land uses that affect water quality.</p>
+      <div class="grid">
+        <a class="card" href="project-water-quality-floodplain.html">
+          <div class="thumb"><img src="Water_Quality_Sites_Reaves.png" alt="Map of water quality sites of concern within the Neuse and Tar-Pamlico river basin floodplains" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Neuse and Tar-Pamlico River Basins, NC &middot; Sound Rivers &middot; June 2026</p>
+            <h3>Water Quality Sites of Concern Within the Neuse and Tar-Pamlico Floodplain</h3>
+            <p class="summary">Maps regulated sites that could release contaminants when the Neuse and Tar-Pamlico flood.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">Floodplain overlay</span></div>
+          </div>
+        </a>
+        <a class="card" href="project-gulfport-storm-surge.html">
+          <div class="thumb"><img src="Reaves_gulfport.png" alt="Map of hurricane storm surge zones, evacuation shelters, hospitals, and roads in Gulfport, Mississippi" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Gulfport, MS &middot; GEOG 455 &middot; September 2026</p>
+            <h3>Gulfport, Mississippi Hurricane Storm Surge Evacuation Map</h3>
+            <p class="summary">Selects evacuation shelters above the surge zone for a FEMA hurricane scenario.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">DEM processing</span><span class="mini-tag">Site selection</span></div>
+          </div>
+        </a>
+        <a class="card" href="project-florida-wetland-resilience.html">
+          <div class="thumb"><img src="Change_in_VR.png" alt="Map of Florida HUC8 watershed units colored by change in coastal wetland vertical resilience between RCP 2.6 and RCP 8.5" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Florida watershed units &middot; GEOG 414 &middot; March 2026</p>
+            <h3>Change in Florida Coastal Wetland Vertical Resilience, RCP 2.6 to RCP 8.5</h3>
+            <p class="summary">Shows which Florida coastal wetlands lose the most resilience under high emissions.</p>
+            <div class="mini-tags"><span class="mini-tag">QGIS</span><span class="mini-tag">Climate scenarios</span><span class="mini-tag">Choropleth</span></div>
+          </div>
+        </a>
+        <a class="card" href="project-portland-parks-water.html">
+          <div class="thumb"><img src="Reaves_Portland_Hydrography.jpg" alt="Map of parks, rivers, and lakes in the Portland, Oregon area over shaded relief" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Portland, OR &middot; October 2026</p>
+            <h3>Portland, Oregon Parks and Water Bodies</h3>
+            <p class="summary">Reference map of parks, rivers, and lakes over hypsometric tinting.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">Hypsometric tinting</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="category" id="terrain">
+      <h2>Terrain &amp; Reference Mapping</h2>
+      <p class="cat-desc">Relief, elevation, and multi-theme reference cartography.</p>
+      <div class="grid">
+        <a class="card" href="project-portland-terrain.html">
+          <div class="thumb"><img src="Reaves_Portland_Terrain_Map.jpg" alt="Terrain map of the Portland, Oregon tri-metro area with hypsometric tints and 600-foot contours" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Portland, OR &middot; September 2026</p>
+            <h3>Portland, Oregon Tri-Metro Area Terrain</h3>
+            <p class="summary">Hypsometric tints and a 600-foot contour that trace the ridges shaping Portland.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">Hillshade</span><span class="mini-tag">Contours</span></div>
+          </div>
+        </a>
+        <a class="card" href="project-colorado-springs.html">
+          <div class="thumb"><img src="Reaves_Colorado_Springs.jpg" alt="Four-panel map of Colorado Springs showing terrain, hydrography, transportation, and population density" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Colorado Springs, CO</p>
+            <h3>Colorado Springs: Terrain, Hydrography, Transportation, and Demography</h3>
+            <p class="summary">A four-panel atlas page profiling one city through four themes.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">Multi-panel layout</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="category" id="census">
+      <h2>Census &amp; Thematic Mapping</h2>
+      <p class="cat-desc">Choropleth design and the choices that shape how data is read.</p>
+      <div class="grid">
+        <a class="card" href="project-portland-classification.html">
+          <div class="thumb"><img src="Reaves_portland_metro.jpg" alt="Four choropleth maps of Portland population density comparing quantile, natural breaks, equal interval, and geometric interval classification" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Portland, OR metropolitan area &middot; 2010 Census tracts</p>
+            <h3>Classifying Population Density: Four Methods Compared</h3>
+            <p class="summary">The same census data mapped four ways to show how class breaks change the story.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">Data classification</span></div>
+          </div>
+        </a>
+        <a class="card" href="project-portland-park-infographic.html">
+          <div class="thumb"><img src="Reaves_Infrographic.png" alt="Infographic with a map of parks and half-mile park access areas in the Portland Tri-Metro region, three key statistics, and bar charts of park acreage by county" loading="lazy"></div>
+          <div class="cap">
+            <p class="meta">Portland, OR &middot; GEOG 455 &middot; November 2026</p>
+            <h3>Park Land by the Numbers: Open Space in the Portland Tri-Metro Region</h3>
+            <p class="summary">A public-facing infographic showing how unevenly park land is shared across three counties.</p>
+            <div class="mini-tags"><span class="mini-tag">ArcGIS Pro</span><span class="mini-tag">Buffers</span><span class="mini-tag">Charts</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!--
+      TO ADD A NEW MAP: add an entry to PROJECTS in build_site.py and run it again,
+      or copy one <a class="card"> block here and one project-*.html page by hand.
+    -->
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Corey Reaves &middot; Chapel Hill, North Carolina</span>
+      <span class="social"><a href="mailto:correaves@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></a><a href="https://www.linkedin.com/in/coreyreaves" target="_blank" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/correaves5" target="_blank" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
