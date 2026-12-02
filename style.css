@@ -324,8 +324,8 @@ h2.label {
 }
 
 /* ---------- Ideal version (v3) additions ---------- */
-.filters { gap: 8px; }
-.filter { font-size: 0.75rem; padding: 7px 12px; letter-spacing: 0.1em; }
+.filters { gap: 10px; }
+.filter { font-size: 0.88rem; padding: 11px 20px; letter-spacing: 0.12em; }
 .card { display: flex; flex-direction: column; }
 .card .cap { display: flex; flex-direction: column; flex: 1; }
 .card .cap .meta { font-style: normal; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; margin: 0 0 6px; }
